@@ -1,6 +1,6 @@
 # CallCost plan
 
-Current plan, owner decisions through 17 October 2026. Edit this file in place; append history to [docs/log.md](docs/log.md). Superseded plans live in [docs/archive/](docs/archive/).
+Current plan, updated 30 December 2026. Edit this file in place; append history to [docs/log.md](docs/log.md). Superseded plans live in [docs/archive/](docs/archive/).
 
 ## 1. Purpose and thesis
 
@@ -46,7 +46,7 @@ App defaults, chosen after viewing the initial data, are **exploratory, not pre-
 | LM Studio | Installed local model discovery/load/unload and inference; runtime settings and identity retained. |
 | mlx-lm 0.32.0 | Pinned converter used for the Qwen weights; see [model preparation](docs/model-preparation.md) and `requirements-conversion.lock`. |
 | Powermetrics | Optional sudo-backed CPU/GPU/ANE power collector with retained samples, baseline and rejection guards. |
-| DeepEval | Proposed Apache 2.0 framework for future summary evaluation; not installed, pinned or validated yet. Maths and automatic checklist checks remain deterministic. |
+| DeepEval | Version 4.3.7 installed for a separate [local judge experiment](scripts/local_judge/README.md). Validation is incomplete. Maths and automatic checklist checks remain deterministic. |
 | Apple M1 Pro, 16 GB RAM | The single measured Mac. Swap is whole-machine activity; the results do not generalise to other devices. |
 
 Before a separately approved Bonsai probe, inspect the exact model revision/licence and runtime requirements, then LM Studio's architecture and PTQ1_0/MLX support. Ordinary GGUF support does not establish Bonsai compatibility. If neither build works in LM Studio, assess a PrismML OpenAI-compatible llama.cpp-server adapter covering request/stream/usage parsing, load lifecycle and process-group sampling; no adapter code or installation is authorized now.
@@ -77,7 +77,7 @@ New task types need 30-50 distinct human-labelled items per metric, target 50/mi
 | Energy/memory gaps | Q6 lacks energy for 85/150 maths and 29/50 summary calls. Sampled process memory is unavailable for 255/1,000 local calls. Cloud client energy was deliberately omitted. Do not reconstruct rejected samples or lower guards. |
 | Billing pending | Matching Google billed Gemini figure/export and VAT treatment. Known all-history list-price equivalent is USD 0.23373225 over 204 successful calls; 18 failed attempts have unknown usage/cost. Private ledger: `runs/gemini-cost-ledger-20261017/`. Reconcile matching scope, not an approximate balance change. |
 | Judge hard cap pending | Owner must check the prepaid balance and confirm an explicit monetary cap; none is approved. Proposed 1,380 physical requests: 480 development, 900 held-out. Current token scenarios estimate USD 2.35980 / 4.20210 / 13.70340, not spending caps. |
-| Judge validation awaiting approval | No judge code, dependency installation, pinned executable manifest or validation exists. The next task is the pinned judge manifest and implementation plan for owner review before any call. Required downloads/installs and all validation calls need explicit approval; the hard monetary cap is still unset. |
+| Gemini validation awaiting approval | Gemini validation has not started. The next task is the pinned judge manifest and implementation plan for owner review before any call. Required downloads/installs and all validation calls need explicit approval; the hard monetary cap is still unset. |
 | Web app not started | Probe/recommendation engine and macOS web page have not been started. |
 | Bonsai pending | Compatibility, thinking and runtime checks are a plan only; separate permission is needed for download, installation, inference or long tests. |
 | Kill criterion 2 unmet | No actual owner-confirmed Fairy model/quantisation/local-cloud decision changed. The owner is considering a dated deferral note; none is adopted. The frozen criterion is unchanged and must not be reported as met. Record an actual decision before changing this assessment; benchmark recommendations alone are insufficient. |

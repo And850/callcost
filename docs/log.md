@@ -194,3 +194,7 @@ Reorganisation verification: 113 tests passed, Ruff reported zero violations, an
 - Next task: the pinned judge manifest and implementation plan for owner review, before any call. Docs/code edits, short offline checks and small commits/pushes are authorized; model calls, downloads, installs, system settings and runs longer than a few minutes require explicit owner approval.
 - [Next-chat opening prompt](next-chat-prompt.md) requires AGENTS.md, then PLAN.md, then their referenced documents; the new chat must report status first and wait.
 - Session-close verification: 113 tests passed, zero Ruff violations, 73 internal Markdown links resolved, six frozen blocks and all 5,398 private run files unchanged. No model calls, downloads, installs or measurement-code changes occurred during handoff preparation.
+
+## 30 December 2026
+
+The owner approved an offline DeepEval evaluation while Gemini was unavailable. The exploratory MLX judge uses the same Qwen family as the local generators. At the memory-pressure pause, 852 of 1,230 checks were saved across 214 complete answers and one partial answer. Another 85 answers had no checks. The initial benchmark and the proposed Gemini validation remain separate. No held-out agreement result is available.
